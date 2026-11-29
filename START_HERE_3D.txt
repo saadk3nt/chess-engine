@@ -1,0 +1,30 @@
+ROYAL CHESS 3D - START HERE
+
+This version uses the Ursina 3D engine and python-chess for legal chess rules.
+The chess pieces and board are built from 3D shapes in the Python code. The
+assets folder contains the music and quieter wooden sound effects.
+
+1. Extract RoyalChess3DProject.zip into your ChessEngine folder. Keep
+   royal_chess_3d.py beside the assets folder.
+2. In VS Code, open Terminal > New Terminal.
+3. Install the two Python packages once:
+
+   python -m pip install ursina chess
+
+4. When installation finishes, run the 3D version:
+
+   python royal_chess_3d.py
+
+Use this exact filename for the 3D game. Running royal_chess.py starts the
+older flat 2D version.
+
+Controls:
+- Click a piece, then click a glowing legal square.
+- Scroll the mouse wheel to zoom in and out.
+- Press F or click Flip to rotate the board view.
+- Press Escape to return to the welcome screen.
+- Open Sound & Display to adjust sound, theme, or font.
+
+Audio note: The background loop was composed by synthesis for this project.
+The move, capture, and interface sounds are short, soft synthesized wood-like
+impacts made for this project. No external audio files are required.
